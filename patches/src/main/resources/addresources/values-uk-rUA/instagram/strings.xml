@@ -27,6 +27,7 @@
     <!-- Ghost Section -->
     <string name="piko_category_ghost">Режим невидимки</string>
     <string name="piko_view_stories_anonymously">Переглядати історії анонімно</string>
+    <string name="piko_pause_reels_watch_history">Призупинити історію переглядів Reels</string>
     <string name="piko_view_live_anonymously">Переглядати прямі ефіри анонімно</string>
     <string name="piko_disable_typing_status">Приховати статус набору тексту</string>
     <string name="piko_disable_screenshot_detection">Вимкнути виявлення знімків екрана</string>

@@ -27,6 +27,7 @@
     <!-- Ghost Section -->
     <string name="piko_category_ghost">幽靈選項</string>
     <string name="piko_view_stories_anonymously">匿名觀看限時動態</string>
+    <string name="piko_pause_reels_watch_history">暫停 Reels 觀看紀錄</string>
     <string name="piko_view_live_anonymously">匿名觀看直播</string>
     <string name="piko_disable_typing_status">隱藏「正在輸入…」狀態</string>
     <string name="piko_disable_screenshot_detection">停用截圖偵測</string>

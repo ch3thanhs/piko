@@ -27,6 +27,7 @@
     <!-- Ghost Section -->
     <string name="piko_category_ghost">Görünmez mod</string>
     <string name="piko_view_stories_anonymously">Hikayeleri anonim olarak görüntüle</string>
+    <string name="piko_pause_reels_watch_history">Reels izleme geçmişini duraklat</string>
     <string name="piko_view_live_anonymously">Canlı yayınları anonim olarak görüntüle</string>
     <string name="piko_disable_typing_status">Yazıyor durumunu devre dışı bırak</string>
     <string name="piko_disable_screenshot_detection">Ekran görüntüsü tespitini devre dışı bırak</string>

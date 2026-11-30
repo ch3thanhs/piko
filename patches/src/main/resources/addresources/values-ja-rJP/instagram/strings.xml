@@ -27,6 +27,7 @@
     <!-- Ghost Section -->
     <string name="piko_category_ghost">匿名</string>
     <string name="piko_view_stories_anonymously">ストーリーを匿名で閲覧</string>
+    <string name="piko_pause_reels_watch_history">リールの視聴履歴を保存しない</string>
     <string name="piko_view_live_anonymously">ライブを匿名で視聴</string>
     <string name="piko_disable_typing_status">入力状態を非表示</string>
     <string name="piko_disable_screenshot_detection">スクリーンショットの検出を無効化</string>

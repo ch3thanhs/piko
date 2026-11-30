@@ -27,6 +27,7 @@
     <!-- Ghost Section -->
     <string name="piko_category_ghost">고스트</string>
     <string name="piko_view_stories_anonymously">스토리 몰래보기</string>
+    <string name="piko_pause_reels_watch_history">릴스 시청 기록 일시 중지</string>
     <string name="piko_view_live_anonymously">라이브 몰래보기</string>
     <string name="piko_disable_typing_status">입력 중 상태 비활성화</string>
     <string name="piko_disable_screenshot_detection">스크린샷 감지 비활성화</string>
@@ -355,7 +356,7 @@
     <string name="piko_action_bar_button_jump_oldest_icon">가장 오래된 메시지로 이동 아이콘</string>
     <string name="piko_jump_oldest_started">가장 오래된 메시지로 이동합니다. 다시 탭하면 취소됩니다</string>
     <string name="piko_jump_oldest_cancelled">취소되었습니다</string>
-    <string name="piko_jump_oldest_stopped">이전 메시지를 불러오는 작업이 중단되었습니다. 다시 탭하면 재시도합니다</string>
+    <string name="piko_jump_oldest_stopped">이전 메시지를 불러오는 작업이 중단되었습니다. 다시 탭하면 다시 시도합니다</string>
     <string name="piko_action_bar_button_profile_info_icon">프로필 정보 아이콘</string>
     <string name="piko_action_bar_button_create_icon">만들기 아이콘</string>
     <string name="piko_action_bar_button_notifications_icon">알림 아이콘</string>
@@ -535,7 +536,7 @@
     <string name="piko_rec_flag_46551_desc" formatted="false">"'계정 개인 정보' 설정 섹션에 사용자가 프로필 사진 확대/축소를 활성화 또는 비활성화할 수 있는 새 버튼을 표시합니다."</string>
     <string name="piko_rec_flag_93842_name" formatted="false">"탐색 줌 애니메이션"</string>
     <string name="piko_rec_flag_group_5a4e2edc04c51be62a40ece694ccdd82_name" formatted="false">"탐색에서 저장된 버튼"</string>
-    <string name="piko_rec_flag_124823_name" formatted="false">"탐색 탬에서 재디자인"</string>
+    <string name="piko_rec_flag_124823_name" formatted="false">"탐색 탭에서 재디자인"</string>
     <string name="piko_rec_flag_77064_name" formatted="false">"닉네임 대신 사용자 이름 표시"</string>
     <string name="piko_rec_flag_77064_desc" formatted="false">"알림 및 다이렉트 메시지 전용입니다"</string>
     <string name="piko_rec_flag_91066_name" formatted="false">"알림 설정 재디자인"</string>
